@@ -412,6 +412,7 @@ public final class SanTrum {
          boolean stale = t != null && t != c && t.x652_I == c.x652_I; // con ở map trước hoặc con vừa gục
          if (stale || t == null && me.x3u4_x9io == null && me.x3u4_xkb0 == null && me.x3u4_xjn4 == null) {
             AutoHunt.aim(me, c);
+            xyhq.x4j7_Z = true; // như tự bấm vào boss: nhảy ra ngoài tầm đánh vẫn giữ ngắm
          }
       }
    }
@@ -526,10 +527,11 @@ public final class SanTrum {
          xyhq c = live();
          if (c != null) {
             x1at.x004_xfi1.x3u4_Z(c);
-            xyhq me = xyhq.x3u4_xyhq();
-            if (me != null && me.x3u4_xyhq == c) {
-               me.x3u4_xyhq = null;
-            }
+         }
+         xyhq me = xyhq.x3u4_xyhq();
+         if (me != null && me.x3u4_xyhq != null && me.x3u4_xyhq.x652_I == -20000 - slot.x3u4_I) {
+            me.x3u4_xyhq = null;
+            xyhq.x4j7_Z = false;
          }
       }
       off();
