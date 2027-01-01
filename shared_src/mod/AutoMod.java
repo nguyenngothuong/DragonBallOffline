@@ -29,7 +29,7 @@ public final class AutoMod {
    /** Chat chạy ở luồng giao diện nên chỉ ghi lại, nhịp game sau mới làm. True = là lệnh, không gửi đi. */
    public static boolean command(String s) {
       String t = s == null ? "" : s.trim().toLowerCase();
-      boolean known = t.length() > 5 && t.startsWith("skill") && AdminBuff.parse(t.substring(5), -1) >= 0;
+      boolean known = "santrum".equals(t) || t.length() > 5 && t.startsWith("skill") && AdminBuff.parse(t.substring(5), -1) >= 0;
       for (int i = 0; i < COMMANDS.length; i++) {
          known |= COMMANDS[i].equals(t);
       }
@@ -57,6 +57,10 @@ public final class AutoMod {
             }
             t = (String)asked.elementAt(0);
             asked.removeElementAt(0);
+         }
+         if (t.equals("santrum")) {
+            SanTrum.menu();
+            continue;
          }
          if (t.startsWith("skill")) {
             AutoHunt.pickKey(AdminBuff.parse(t.substring(5), 0));

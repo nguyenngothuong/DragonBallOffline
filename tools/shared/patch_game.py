@@ -168,6 +168,14 @@ def bot_hooks():
     swap(bot, ready, "    :cond_3b\n    const/4 p0, 0x1\n", "    :cond_3b\n    invoke-static {v7, v8, v9}, Lmod/BotMind;->press(Lx/xjx9;J)Z\n\n    move-result p0\n")
 
 
+def boss_hooks():
+    """Boss săn trùm (mod.SanTrum): bỏ trần sát thương và không nổ theo chu kỳ."""
+    boss = "x/xm4j"
+    line = "    const/16 v15, -0x39d\n\n    if-eq v10, v15, :cond_12e\n"
+    swap(boss, "xvkd(IJZBII)Z", line, "    invoke-static {v10}, Lmod/SanTrum;->uncapped(I)Z\n\n    move-result v15\n\n    if-nez v15, :cond_12e\n\n" + line)
+    entry(boss, "xaqf(Lx/xyhq;Lx/xzs3;Lx/xyhq;J)V", "    iget v0, p1, Lx/xzs3;->x004:I\n\n    invoke-static {v0}, Lmod/SanTrum;->quiet(I)Z\n\n    move-result v0\n\n    if-eqz v0, :cond_mod\n\n    return-void\n\n    :cond_mod\n", "SanTrum;->quiet")
+
+
 def hooks():
     # TNSM: hệ số riêng cho người chơi và đệ
     swap("x/x6uu", None, "invoke-static {v0, v9, v10}, Lx/xc40;->xvkd(Lx/x7cd;J)J", "invoke-static {v0, v9, v10}, Lmod/GameMod;->exp(Lx/x7cd;J)J")
@@ -203,6 +211,7 @@ open_members()
 hooks()
 mod_hooks()
 bot_hooks()
+boss_hooks()
 for cls in sorted(changed):
     with open(os.path.join(root, cls + ".smali"), "w", encoding="utf-8", newline="") as f:
         f.write(files[cls].replace("\n", "\r\n") if cls in crlf else files[cls])

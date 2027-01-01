@@ -51217,7 +51217,7 @@
     return-void
 .end method
 
-.method private static xa7i(Lx/xzs3;)V
+.method public static xa7i(Lx/xzs3;)V
     .registers 16
 
     if-nez p0, :cond_xa7i_nn
@@ -54048,6 +54048,18 @@
 
 .method private static xaqf(Lx/xyhq;Lx/xzs3;Lx/xyhq;J)V
     .registers 10
+
+    iget v0, p1, Lx/xzs3;->x004:I
+
+    invoke-static {v0}, Lmod/SanTrum;->quiet(I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_mod
+
+    return-void
+
+    :cond_mod
 
     iget-wide v0, p1, Lx/xzs3;->xzkv:J
 
@@ -59100,7 +59112,7 @@
     return p0
 .end method
 
-.method private static xt2k()V
+.method public static xt2k()V
     .registers 29
 
     sget-boolean v0, Lx/xm4j;->xv43:Z
@@ -68401,6 +68413,12 @@
     if-eqz v10, :cond_12e
 
     iget v10, v1, Lx/xzs3;->x004:I
+
+    invoke-static {v10}, Lmod/SanTrum;->uncapped(I)Z
+
+    move-result v15
+
+    if-nez v15, :cond_12e
 
     const/16 v15, -0x39d
 

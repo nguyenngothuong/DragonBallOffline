@@ -5,7 +5,7 @@
 # instance fields
 .field x004:B
 
-.field x004:I
+.field public x004:I
 
 .field x004:J
 
@@ -13,7 +13,7 @@
 
 .field x004:Z
 
-.field x102:I
+.field public x102:I
 
 .field x102:J
 
@@ -33,7 +33,7 @@
 
 .field x1oh:B
 
-.field x1oh:I
+.field public x1oh:I
 
 .field x1oh:J
 
@@ -47,7 +47,7 @@
 
 .field x1uf:Z
 
-.field x37m:J
+.field public x37m:J
 
 .field x38g:I
 
@@ -57,11 +57,11 @@
 
 .field x3u4:B
 
-.field x3u4:I
+.field public x3u4:I
 
 .field public x3u4:J
 
-.field x3u4:Ljava/lang/String;
+.field public x3u4:Ljava/lang/String;
 
 .field x3u4:Lx/xkb0;
 
@@ -69,11 +69,11 @@
 
 .field x3u4:Z
 
-.field x3u4:[J
+.field public x3u4:[J
 
 .field x3u4:[Ljava/lang/String;
 
-.field x3u4:[[I
+.field public x3u4:[[I
 
 .field x43l:I
 
@@ -127,7 +127,7 @@
 
 .field x5y7:Z
 
-.field x652:I
+.field public x652:I
 
 .field x652:J
 
@@ -151,7 +151,7 @@
 
 .field x8g2:J
 
-.field x8mt:J
+.field public x8mt:J
 
 .field x99k:I
 
@@ -197,7 +197,7 @@
 
 .field xafd:J
 
-.field xaqf:I
+.field public xaqf:I
 
 .field xaqf:J
 
@@ -215,7 +215,7 @@
 
 .field xe1a:J
 
-.field xe1a:Z
+.field public xe1a:Z
 
 .field xetz:J
 
@@ -225,7 +225,7 @@
 
 .field xeul:Z
 
-.field xf2c:J
+.field public xf2c:J
 
 .field xfi1:I
 
@@ -237,7 +237,7 @@
 
 .field xfxq:J
 
-.field xfxq:Z
+.field public xfxq:Z
 
 .field xh52:I
 
@@ -365,7 +365,7 @@
 
 .field xv43:Z
 
-.field xv4z:I
+.field public xv4z:I
 
 .field xv4z:J
 
@@ -409,7 +409,7 @@
 
 .field xz82:B
 
-.field xz82:I
+.field public xz82:I
 
 .field xz82:J
 
@@ -421,7 +421,7 @@
 
 
 # direct methods
-.method constructor <init>(IIIIIILjava/lang/String;IIIJII)V
+.method public constructor <init>(IIIIIILjava/lang/String;IIIJII)V
     .registers 17
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V

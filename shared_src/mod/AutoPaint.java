@@ -186,6 +186,7 @@ public final class AutoPaint {
          lines(g, me);
          left(g, p, me);
          right(g, me);
+         SanTrum.paint(g);
          AutoMap.paint(g);
          AutoMenu.paint(g);
       } catch (Exception ignored) {

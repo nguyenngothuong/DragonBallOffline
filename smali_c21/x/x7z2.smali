@@ -683,7 +683,7 @@
     throw p0
 .end method
 
-.method static x3u4(Ljava/lang/String;)V
+.method public static x3u4(Ljava/lang/String;)V
     .registers 8
 
     invoke-static {}, Lx/x391;->xyhq()Z

@@ -98,6 +98,7 @@ public final class GameMod {
             BuffScr.popup();
             AdminTool.tick(p);
             AutoMod.tick(p);
+            SanTrum.tick();
          }
       } catch (Exception e) {
          e.printStackTrace();
