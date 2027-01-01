@@ -48,7 +48,7 @@
 
     sput-object v0, Lx/xvqx;->x3u4:[Ljava/lang/String;
 
-    const/16 v0, 0xad
+    const/16 v0, 0xb0
 
     new-array v0, v0, [[Ljava/lang/String;
 
@@ -6208,6 +6208,42 @@
 
     aput-object v1, v0, v2
 
+    const-string v3, "187"
+
+    const-string v4, "V\u00f4 H\u1ea1n Th\u00e0nh"
+
+    const-string v5, "10"
+
+    const-string v6, "15"
+
+    const-string v7, "[0,2,1,44,0]"
+
+    const-string v8, "0"
+
+    const-string v9, "2"
+
+    const-string v10, "1"
+
+    const-string v11, "44"
+
+    const-string v12, "0"
+
+    const-string v13, "[[\"N\u00fai Nh\u1ec7n Natagumo\",0,672,24,696,0,0,191,1608,384]]"
+
+    const-string v14, "[[46,6,1500,84,576],[47,7,3000,1524,576],[50,6,1500,60,456],[46,6,1500,1644,456],[47,7,3000,132,336],[50,6,1500,84,216],[46,6,1500,1260,576],[47,7,3000,1620,576],[50,6,1500,1380,456],[46,6,1500,1524,336],[47,7,3000,1356,216],[50,6,1500,1644,216]]"
+
+    const-string v15, "[]"
+
+    const-string v16, "0"
+
+    filled-new-array/range {v3 .. v16}, [Ljava/lang/String;
+
+    move-result-object v1
+
+    const/16 v2, 0xab
+
+    aput-object v1, v0, v2
+
     const-string v3, "188"
 
     const-string v4, "Thung L\u0169ng T\u1eadn C\u00f9ng"
@@ -6228,45 +6264,9 @@
 
     const-string v12, "9"
 
-    const-string v13, "[[\"V\u00f4 H\u1ea1n Th\u00e0nh\",1992,312,2016,336,0,0,187,60,696]]"
+    const-string v13, "[[\"R\u1eebng T\u1eed Th\u1ea7n\",0,312,24,336,0,0,189,1512,312]]"
 
-    const-string v14, "[[54,13,300000,84,336],[55,14,350000,180,336],[54,13,300000,276,336],[43,10,80000,348,336],[55,14,350000,420,432],[54,13,300000,1596,432],[43,10,80000,1668,336],[55,14,350000,1716,336],[54,13,300000,1812,336],[55,14,350000,1908,336]]"
-
-    const-string v15, "[]"
-
-    const-string v16, "0"
-
-    filled-new-array/range {v3 .. v16}, [Ljava/lang/String;
-
-    move-result-object v1
-
-    const/16 v2, 0xab
-
-    aput-object v1, v0, v2
-
-    const-string v3, "187"
-
-    const-string v4, "V\u00f4 H\u1ea1n Th\u00e0nh"
-
-    const-string v5, "10"
-
-    const-string v6, "15"
-
-    const-string v7, "[0,2,0,44,0]"
-
-    const-string v8, "0"
-
-    const-string v9, "2"
-
-    const-string v10, "1"
-
-    const-string v11, "44"
-
-    const-string v12, "0"
-
-    const-string v13, "[[\"Thung L\u0169ng T\u1eadn C\u00f9ng\",0,672,24,696,0,0,188,1944,336]]"
-
-    const-string v14, "[[46,10,110000,156,576],[47,11,120000,444,576],[50,12,180000,84,456],[46,10,110000,348,456],[47,11,120000,156,336],[50,12,180000,324,216],[46,10,110000,1260,576],[47,11,120000,1572,576],[50,12,180000,1380,456],[46,10,110000,1524,336],[47,11,120000,1356,216],[50,12,180000,1212,336]]"
+    const-string v14, "[[54,7,3000,1548,432],[43,6,1500,1476,528],[55,7,3000,1668,336],[54,7,3000,1740,336],[55,7,3000,1812,336],[54,7,3000,1884,336],[43,6,1500,1956,336],[54,7,3000,444,432]]"
 
     const-string v15, "[]"
 
@@ -6277,6 +6277,114 @@
     move-result-object v1
 
     const/16 v2, 0xac
+
+    aput-object v1, v0, v2
+
+    const-string v3, "189"
+
+    const-string v4, "R\u1eebng T\u1eed Th\u1ea7n"
+
+    const-string v5, "10"
+
+    const-string v6, "15"
+
+    const-string v7, "[0,2,0,10,9]"
+
+    const-string v8, "0"
+
+    const-string v9, "2"
+
+    const-string v10, "0"
+
+    const-string v11, "10"
+
+    const-string v12, "9"
+
+    const-string v13, "[[\"Thung L\u0169ng T\u1eadn C\u00f9ng\",1560,288,1584,312,0,0,188,60,336]]"
+
+    const-string v14, "[[44,6,1500,36,312],[45,7,3000,60,312],[43,6,1500,108,312],[44,6,1500,1164,360],[45,7,3000,1188,360],[43,6,1500,1236,360],[44,6,1500,1260,360],[45,7,3000,1308,312]]"
+
+    const-string v15, "[]"
+
+    const-string v16, "0"
+
+    filled-new-array/range {v3 .. v16}, [Ljava/lang/String;
+
+    move-result-object v1
+
+    const/16 v2, 0xad
+
+    aput-object v1, v0, v2
+
+    const-string v3, "190"
+
+    const-string v4, "N\u00fai Tuy\u1ebft"
+
+    const-string v5, "10"
+
+    const-string v6, "15"
+
+    const-string v7, "[0,2,4,24,8]"
+
+    const-string v8, "0"
+
+    const-string v9, "2"
+
+    const-string v10, "4"
+
+    const-string v11, "24"
+
+    const-string v12, "8"
+
+    const-string v13, "[[\"N\u00fai Nh\u1ec7n Natagumo\",1656,384,1680,408,0,0,191,60,384]]"
+
+    const-string v14, "[[44,6,1500,660,264],[45,7,3000,708,264],[43,6,1500,1092,216],[44,6,1500,1164,216],[45,7,3000,804,408],[43,6,1500,924,408],[44,6,1500,1452,168],[45,7,3000,1572,168],[44,6,1500,1356,408]]"
+
+    const-string v15, "[]"
+
+    const-string v16, "0"
+
+    filled-new-array/range {v3 .. v16}, [Ljava/lang/String;
+
+    move-result-object v1
+
+    const/16 v2, 0xae
+
+    aput-object v1, v0, v2
+
+    const-string v3, "191"
+
+    const-string v4, "N\u00fai Nh\u1ec7n Natagumo"
+
+    const-string v5, "10"
+
+    const-string v6, "15"
+
+    const-string v7, "[0,2,1,23,0]"
+
+    const-string v8, "0"
+
+    const-string v9, "2"
+
+    const-string v10, "1"
+
+    const-string v11, "23"
+
+    const-string v12, "0"
+
+    const-string v13, "[[\"N\u00fai Tuy\u1ebft\",0,360,24,384,0,0,190,1608,408],[\"V\u00f4 H\u1ea1n Th\u00e0nh\",1656,360,1680,384,0,0,187,60,696]]"
+
+    const-string v14, "[[49,6,1500,804,168],[50,6,1500,900,168],[49,6,1500,1284,312],[46,6,1500,1380,312],[50,6,1500,1020,384],[49,6,1500,1116,384],[50,6,1500,1212,312],[46,6,1500,1332,312]]"
+
+    const-string v15, "[]"
+
+    const-string v16, "0"
+
+    filled-new-array/range {v3 .. v16}, [Ljava/lang/String;
+
+    move-result-object v1
+
+    const/16 v2, 0xaf
 
     aput-object v1, v0, v2
 
