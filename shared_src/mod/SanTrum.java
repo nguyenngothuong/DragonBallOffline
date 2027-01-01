@@ -88,6 +88,8 @@ public final class SanTrum {
    private static final int REACH = 40;
    /** Khoảng cách đứng chưởng. */
    private static final int FAR = 120;
+   /** Mỏm đá cao hơn người chơi tới chừng này thì boss nhảy lên đứng, cao hơn nữa thì đổi bên. */
+   private static final int LEDGE = 96;
 
    /** Mã mẫu của ô boss, không trùng boss nào của game. */
    private static final int TPL = -950;
@@ -169,7 +171,18 @@ public final class SanTrum {
          side = -side;
          x = me.xvkd_I + side * far;
       }
-      int y = me.xyhq_I - high;
+      int y = stand(x, me.xyhq_I);
+      if (y < 0) {
+         // Bên này là vách đá cao: thử bên kia, hai bên đều vướng thì đứng ngay chỗ người chơi
+         side = -side;
+         x = me.xvkd_I + side * far;
+         y = stand(x, me.xyhq_I);
+         if (y < 0) {
+            x = me.xvkd_I;
+            y = me.xyhq_I;
+         }
+      }
+      y -= high;
       boolean there = Math.abs(boss.xvkd_I - x) <= 6 && Math.abs(boss.xyhq_I - y) <= 20;
       if (!there && now < giveUpAt) {
          if (now >= moveAt && now >= nextHit - 400L) {
@@ -192,6 +205,28 @@ public final class SanTrum {
       plan();
       giveUpAt = nextHit + 1200L;
       return true;
+   }
+
+   /**
+    * Độ cao boss đứng được ở cột x, gần độ cao y nhất có thể: dưới chân còn mặt đất thì giữ y, đang nằm trong lòng đất
+    * thì lên mặt đất phía trên. -1 = ngoài map hoặc vách cao quá.
+    */
+   private static int stand(int x, int y) {
+      if (x < 36 || x > x2qg.xyhq_I - 36) {
+         return -1;
+      }
+      int row = (y + 23) / 24;
+      for (int r = row; r < x2qg.xvkd_I; r++) {
+         if (x2qg.x3u4_Z(x, r * 24, 2)) {
+            return y;
+         }
+      }
+      for (int r = row - 1; r >= 0 && y - r * 24 <= LEDGE; r--) {
+         if (x2qg.x3u4_Z(x, r * 24, 2)) {
+            return r * 24;
+         }
+      }
+      return -1;
    }
 
    /** Cứ bốn đòn: hai đòn gần, một đòn sau khi vòng sang bên kia, một đòn lùi ra chưởng (nửa số lần bay cao). */
