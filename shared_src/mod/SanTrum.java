@@ -17,10 +17,10 @@ public final class SanTrum {
     * điểm vào (0) thì không hiện trong menu.
     */
    private static final int[][] MAPS = {
-      {189, 0, 0, 0, 0, 0},
+      {189, 0, 576, 432, 936, 432},
       {188, 0, 672, 600, 1248, 600},
-      {190, 1, 0, 0, 0, 0},
-      {191, 1, 0, 0, 0, 0},
+      {190, 1, 120, 408, 456, 408},
+      {191, 1, 144, 384, 528, 384},
       {187, 1, 696, 696, 1008, 696},
    };
    private static final String[] MAP_NAME = {"Rừng\nTử Thần", "Thung Lũng\nTận Cùng", "Núi Tuyết", "Núi Nhện\nNatagumo", "Vô Hạn\nThành"};
@@ -92,10 +92,10 @@ public final class SanTrum {
    /** Mã mẫu của ô boss, không trùng boss nào của game. */
    private static final int TPL = -950;
    private static final long NEXT_MS = 5000L;
-   private static final long REST_MS = 60000L;
+   private static final long REST_MS = 300000L;
    /** % rơi cải trang: boss thường, boss cuối dãy. */
-   private static final int DROP = 100;
-   private static final int DROP_LAST = 100;
+   private static final int DROP = 10;
+   private static final int DROP_LAST = 20;
    private static final int GOLD = 190;
    private static final String STORE = "santrum";
 
