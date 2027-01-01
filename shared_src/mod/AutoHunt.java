@@ -189,7 +189,7 @@ final class AutoHunt {
       }
    }
 
-   private static void aim(xyhq me, xyhq c) {
+   static void aim(xyhq me, xyhq c) {
       if (me.x3u4_xyhq != c) {
          me.x3u4_V((Object)c);
       }

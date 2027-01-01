@@ -407,6 +407,10 @@ public final class SanTrum {
       } else {
          lastX = c.xvkd_I;
          lastY = c.xyhq_I;
+         // Boss hay vòng ra sau lưng làm mất mục tiêu: chưa ngắm ai thì ngắm boss, đang ngắm thứ khác thì để yên
+         if (me.x3u4_xyhq == null && me.x3u4_x9io == null && me.x3u4_xkb0 == null && me.x3u4_xjn4 == null) {
+            AutoHunt.aim(me, c);
+         }
       }
    }
 
