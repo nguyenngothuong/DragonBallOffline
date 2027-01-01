@@ -54,6 +54,7 @@ public final class AutoMenu implements x5j3, CommandListener {
    private static final int BOT = 54;
    private static final int SANTRUM = 55;
    static final int HUNT_MAP = 56;
+   static final int HUNT_GROUP = 57;
    private static final String[] BOT_LEVEL = {"Tắt", "Vừa", "Khó"};
    private static final int ASK = 100;
    /** 1000 + k: bật tắt công tắc k. */
@@ -233,6 +234,7 @@ public final class AutoMenu implements x5j3, CommandListener {
       switch (cmd) {
          case BOSSES: bosses(); break;
          case SANTRUM: SanTrum.menu(); break;
+         case HUNT_GROUP: SanTrum.menu(((Integer)arg).intValue()); break;
          case HUNT_MAP: SanTrum.go(((Integer)arg).intValue()); break;
          case AUTO: auto(); break;
          case TOOLS: tools(); break;

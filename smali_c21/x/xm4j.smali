@@ -47646,6 +47646,16 @@
 .method private static x9xs(Lx/xyhq;Lx/xzs3;Lx/xyhq;J)V
     .registers 7
 
+    invoke-static/range {p0 .. p2}, Lmod/SanTrum;->fight(Lx/xyhq;Lx/xzs3;Lx/xyhq;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_mod
+
+    return-void
+
+    :cond_mod
+
     iget v0, p1, Lx/xzs3;->x004:I
 
     const/16 v1, -0x4d
@@ -54048,18 +54058,6 @@
 
 .method private static xaqf(Lx/xyhq;Lx/xzs3;Lx/xyhq;J)V
     .registers 10
-
-    iget v0, p1, Lx/xzs3;->x004:I
-
-    invoke-static {v0}, Lmod/SanTrum;->quiet(I)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_mod
-
-    return-void
-
-    :cond_mod
 
     iget-wide v0, p1, Lx/xzs3;->xzkv:J
 
@@ -68414,12 +68412,21 @@
 
     iget v10, v1, Lx/xzs3;->x004:I
 
-    invoke-static {v10}, Lmod/SanTrum;->uncapped(I)Z
+    invoke-static {v10}, Lmod/SanTrum;->owns(I)Z
 
     move-result v15
 
-    if-nez v15, :cond_12e
+    if-eqz v15, :cond_st
 
+    if-nez v6, :cond_12e
+
+    invoke-static {v4, v5}, Lmod/SanTrum;->cap(J)J
+
+    move-result-wide v4
+
+    goto :cond_12e
+
+    :cond_st
     const/16 v15, -0x39d
 
     if-eq v10, v15, :cond_12e
@@ -74318,7 +74325,7 @@
     goto :goto_5
 .end method
 
-.method private static xyhq(Lx/xyhq;II)V
+.method public static xyhq(Lx/xyhq;II)V
     .registers 10
 
     if-nez p0, :cond_3
@@ -74702,7 +74709,7 @@
     return-void
 .end method
 
-.method private static xyhq(Lx/xyhq;Lx/xzs3;Lx/xyhq;[I)V
+.method public static xyhq(Lx/xyhq;Lx/xzs3;Lx/xyhq;[I)V
     .registers 22
 
     move-object/from16 v0, p0

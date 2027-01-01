@@ -169,11 +169,11 @@ def bot_hooks():
 
 
 def boss_hooks():
-    """Boss săn trùm (mod.SanTrum): bỏ trần sát thương và không nổ theo chu kỳ."""
+    """Boss săn trùm (mod.SanTrum): trần sát thương riêng, tự lo di chuyển và ra đòn."""
     boss = "x/xm4j"
     line = "    const/16 v15, -0x39d\n\n    if-eq v10, v15, :cond_12e\n"
-    swap(boss, "xvkd(IJZBII)Z", line, "    invoke-static {v10}, Lmod/SanTrum;->uncapped(I)Z\n\n    move-result v15\n\n    if-nez v15, :cond_12e\n\n" + line)
-    entry(boss, "xaqf(Lx/xyhq;Lx/xzs3;Lx/xyhq;J)V", "    iget v0, p1, Lx/xzs3;->x004:I\n\n    invoke-static {v0}, Lmod/SanTrum;->quiet(I)Z\n\n    move-result v0\n\n    if-eqz v0, :cond_mod\n\n    return-void\n\n    :cond_mod\n", "SanTrum;->quiet")
+    swap(boss, "xvkd(IJZBII)Z", line, "    invoke-static {v10}, Lmod/SanTrum;->owns(I)Z\n\n    move-result v15\n\n    if-eqz v15, :cond_st\n\n    if-nez v6, :cond_12e\n\n    invoke-static {v4, v5}, Lmod/SanTrum;->cap(J)J\n\n    move-result-wide v4\n\n    goto :cond_12e\n\n    :cond_st\n" + line)
+    entry(boss, "x9xs(Lx/xyhq;Lx/xzs3;Lx/xyhq;J)V", "    invoke-static/range {p0 .. p2}, Lmod/SanTrum;->fight(Lx/xyhq;Lx/xzs3;Lx/xyhq;)Z\n\n    move-result v0\n\n    if-eqz v0, :cond_mod\n\n    return-void\n\n    :cond_mod\n", "SanTrum;->fight")
 
 
 def hooks():
