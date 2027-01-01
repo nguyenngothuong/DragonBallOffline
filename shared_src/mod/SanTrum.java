@@ -408,7 +408,9 @@ public final class SanTrum {
          lastX = c.xvkd_I;
          lastY = c.xyhq_I;
          // Boss hay vòng ra sau lưng làm mất mục tiêu: chưa ngắm ai thì ngắm boss, đang ngắm thứ khác thì để yên
-         if (me.x3u4_xyhq == null && me.x3u4_x9io == null && me.x3u4_xkb0 == null && me.x3u4_xjn4 == null) {
+         xyhq t = me.x3u4_xyhq;
+         boolean stale = t != null && t != c && t.x652_I == c.x652_I; // con ở map trước hoặc con vừa gục
+         if (stale || t == null && me.x3u4_x9io == null && me.x3u4_xkb0 == null && me.x3u4_xjn4 == null) {
             AutoHunt.aim(me, c);
          }
       }
