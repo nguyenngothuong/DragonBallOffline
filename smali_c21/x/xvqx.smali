@@ -48,7 +48,7 @@
 
     sput-object v0, Lx/xvqx;->x3u4:[Ljava/lang/String;
 
-    const/16 v0, 0xab
+    const/16 v0, 0xad
 
     new-array v0, v0, [[Ljava/lang/String;
 
@@ -6205,6 +6205,78 @@
     move-result-object v1
 
     const/16 v2, 0xaa
+
+    aput-object v1, v0, v2
+
+    const-string v3, "188"
+
+    const-string v4, "Thung L\u0169ng T\u1eadn C\u00f9ng"
+
+    const-string v5, "10"
+
+    const-string v6, "15"
+
+    const-string v7, "[0,2,0,43,9]"
+
+    const-string v8, "0"
+
+    const-string v9, "2"
+
+    const-string v10, "0"
+
+    const-string v11, "43"
+
+    const-string v12, "9"
+
+    const-string v13, "[[\"V\u00f4 H\u1ea1n Th\u00e0nh\",1992,312,2016,336,0,0,187,60,696]]"
+
+    const-string v14, "[[54,13,300000,84,336],[55,14,350000,180,336],[54,13,300000,276,336],[43,10,80000,348,336],[55,14,350000,420,432],[54,13,300000,1596,432],[43,10,80000,1668,336],[55,14,350000,1716,336],[54,13,300000,1812,336],[55,14,350000,1908,336]]"
+
+    const-string v15, "[]"
+
+    const-string v16, "0"
+
+    filled-new-array/range {v3 .. v16}, [Ljava/lang/String;
+
+    move-result-object v1
+
+    const/16 v2, 0xab
+
+    aput-object v1, v0, v2
+
+    const-string v3, "187"
+
+    const-string v4, "V\u00f4 H\u1ea1n Th\u00e0nh"
+
+    const-string v5, "10"
+
+    const-string v6, "15"
+
+    const-string v7, "[0,2,0,44,0]"
+
+    const-string v8, "0"
+
+    const-string v9, "2"
+
+    const-string v10, "1"
+
+    const-string v11, "44"
+
+    const-string v12, "0"
+
+    const-string v13, "[[\"Thung L\u0169ng T\u1eadn C\u00f9ng\",0,672,24,696,0,0,188,1944,336]]"
+
+    const-string v14, "[[46,10,110000,156,576],[47,11,120000,444,576],[50,12,180000,84,456],[46,10,110000,348,456],[47,11,120000,156,336],[50,12,180000,324,216],[46,10,110000,1260,576],[47,11,120000,1572,576],[50,12,180000,1380,456],[46,10,110000,1524,336],[47,11,120000,1356,216],[50,12,180000,1212,336]]"
+
+    const-string v15, "[]"
+
+    const-string v16, "0"
+
+    filled-new-array/range {v3 .. v16}, [Ljava/lang/String;
+
+    move-result-object v1
+
+    const/16 v2, 0xac
 
     aput-object v1, v0, v2
 
